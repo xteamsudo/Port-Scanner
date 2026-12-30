@@ -73,5 +73,3 @@ Done in 1.01 seconds
 ## Disclaimer
 
 This project is for learning and for testing systems you own. I am not responsible for misuse.
-qqqqqqqqqqq
-qqqq
